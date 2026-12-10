@@ -1,0 +1,6 @@
+# ambulanceId (one unit per line - availability is worked out from active emergencies)
+AMB-01
+AMB-02
+AMB-03
+AMB-04
+AMB-05

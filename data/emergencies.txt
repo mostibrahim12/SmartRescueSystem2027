@@ -1,0 +1,4 @@
+# incidentId|location|description|dateTime|type|severity|patients|status|ambulanceId|hospital|reporterName|reporterPhone|verifiedBy|paramedic
+INC-2026-0001|Ring Road, exit 12|Two-car collision, driver trapped|2026-11-20T08:15|Accident|High|2|RESOLVED|AMB-02|St. Mary Trauma Center|Hana Mostafa|01001234567|Duty Operator|Paramedic
+INC-2026-0002|Nile Tower, 14th floor|Smoke from apartment kitchen|2026-11-22T19:40|Fire|Critical|3|RESPONDING|AMB-01||Karim Adel|01119876543|Duty Operator|
+INC-2026-0003|Al-Azhar Park main gate|Elderly man collapsed, chest pain|2026-11-23T09:05|Cardiac|High|1|REPORTED|||Mona Samir|01223334444||

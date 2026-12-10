@@ -1,0 +1,5 @@
+# name|availableBeds|emergencyCapacity|specialty
+City General Hospital|40|10|General
+St. Mary Trauma Center|15|6|Trauma
+Northside Burns Unit|8|4|Burns
+Heart & Lung Institute|12|3|Cardiology
